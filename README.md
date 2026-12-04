@@ -65,7 +65,7 @@ I decided to take spare time focusing on feeding more knowledge:books: to myself
 
 <p align=""> 
   <a href="https://www.credly.com/badges/14b87040-30ed-446d-b269-b693a2f0a0d0">
-    <img width="200" height="200" src="https://images.credly.com/size/220x220/images/19c4e804-54fe-4857-b022-7cfd5520596c/image.png" alt="RHCE" />
+    <img width="200" height="200" src="[https://images.credly.com/size/220x220/images/19c4e804-54fe-4857-b022-7cfd5520596c/image.png](https://images.credly.com/size/680x680/images/7d4ee7c1-e4ef-434c-897b-7e2161243428/blob)" alt="RHCE" />
   </a>
   <a href="https://www.credly.com/badges/46d4a035-24e7-4408-9237-42eba03c64cf">
     <img width="200" height="200" src="https://images.credly.com/size/220x220/images/572de0ba-2c59-4816-a59d-b0e1687e45ee/image.png" alt="RHCSA" />
